@@ -64,7 +64,7 @@ func main() {
 	if err != nil {
 		log.Fatal(err)
 	}
-	filepath := filepath.Join("../generated", "go_published.json")
+	filepath := filepath.Join("../generated", "go_published_rest.json")
 	f, err := os.Create(filepath)
 	if err != nil {
 		log.Fatal(err)
